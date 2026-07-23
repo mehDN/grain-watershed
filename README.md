@@ -1,7 +1,7 @@
 # Grain & Microstructure Size Analyzer for SEM Images
 
 **Adapted for WC-Co Cemented Carbides Research**  
-Based on Mehdi Nourazar's papers:
+Based on the following papers:
 
 - Mehdi Nourazar, *Carbon trapping at the solid–liquid interface in cemented carbides*, Computational Materials Science **262**, 114388 (2026). DOI: [10.1016/j.commatsci.2025.114388](https://doi.org/10.1016/j.commatsci.2025.114388)
 - Mehdi Nourazar and Pavel A. Korzhavyi, *Premelting in dissolution of cemented carbides*, Physical Review Materials **9**, 103404 (2025). DOI: [10.1103/35tp-fss7](https://doi.org/10.1103/35tp-fss7)
@@ -26,7 +26,7 @@ The code is an evolution of the OpenCV + Canny edge detection workflow described
   - `grain_sizes.csv` (detailed statistics)
   - `annotated_image.png` (grains labeled with ID + size)
   - Visual boundary overlay
-- Fully aligned with the methodology in Nourazar's work (Canny, OpenCV, particle dimension tracking)
+- Fully aligned with the methodology in Mehdi's work (Canny, OpenCV, particle dimension tracking)
 
 ---
 
@@ -53,7 +53,7 @@ Calibrate `--scale` from the SEM scale bar (pixels per μm, or as documented in 
 
 ## Citation
 
-If you use this repository or methods derived from it, please cite the following papers:
+When using this repository or methods derived from it, please cite the following papers:
 
 1. **Mehdi Nourazar**  
    *Carbon trapping at the solid–liquid interface in cemented carbides*  
