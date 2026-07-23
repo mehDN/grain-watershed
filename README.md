@@ -2,8 +2,9 @@
 
 **Adapted for WC-Co Cemented Carbides Research**  
 Based on Mehdi Nourazar's papers:
-- *Carbon trapping at the solid–liquid interface in cemented carbides* (Computational Materials Science, 2026)
-- *Premelting in dissolution of cemented carbides* (Physical Review Materials, 2025)
+
+- Mehdi Nourazar, *Carbon trapping at the solid–liquid interface in cemented carbides*, Computational Materials Science **262**, 114388 (2026). DOI: [10.1016/j.commatsci.2025.114388](https://doi.org/10.1016/j.commatsci.2025.114388)
+- Mehdi Nourazar and Pavel A. Korzhavyi, *Premelting in dissolution of cemented carbides*, Physical Review Materials **9**, 103404 (2025). DOI: [10.1103/35tp-fss7](https://doi.org/10.1103/35tp-fss7)
 
 ---
 
@@ -32,9 +33,9 @@ The code is an evolution of the OpenCV + Canny edge detection workflow described
 ## 📁 Files
 
 - `grains_watershed.py` — Main analysis script (adapted from `mm.py` + papers)
-- `image.png` — Example WC-Co microstructure image with 10 μm scale bar
-- `annotated_image.png` — Output with labeled grains
-- `grain_sizes.csv` — Full measurement results
+- `o.png` — Example WC-Co microstructure image
+- `annotated_area_um2.png` — Output with labeled grains (area in μm²)
+- `grain_areas_um2.txt` — Full measurement results
 - `README.md` — This file
 
 ---
@@ -42,7 +43,56 @@ The code is an evolution of the OpenCV + Canny edge detection workflow described
 ## 🚀 Quick Start
 
 ```bash
-cd /home/workdir/attachments
-
 # Run on the example image
-python3 grains_watershed.py -i image.png --scale 0.052 --min_area 800
+python3 grains_watershed.py -i o.png --scale 0.052 --min_area_px 800
+```
+
+Calibrate `--scale` from the SEM scale bar (pixels per μm, or as documented in the script help). Adjust `--min_area_px` and `--dist_threshold` for your microstructure.
+
+---
+
+## Citation
+
+If you use this repository or methods derived from it, please cite the following papers:
+
+1. **Mehdi Nourazar**  
+   *Carbon trapping at the solid–liquid interface in cemented carbides*  
+   Computational Materials Science **262**, 114388 (2026)  
+   DOI: [https://doi.org/10.1016/j.commatsci.2025.114388](https://doi.org/10.1016/j.commatsci.2025.114388)
+
+2. **Mehdi Nourazar** and **Pavel A. Korzhavyi**  
+   *Premelting in dissolution of cemented carbides*  
+   Physical Review Materials **9**, 103404 (2025)  
+   DOI: [https://doi.org/10.1103/35tp-fss7](https://doi.org/10.1103/35tp-fss7)
+
+### BibTeX
+
+```bibtex
+@article{Nourazar2026CarbonTrapping,
+  author  = {Nourazar, Mehdi},
+  title   = {Carbon trapping at the solid--liquid interface in cemented carbides},
+  journal = {Computational Materials Science},
+  volume  = {262},
+  pages   = {114388},
+  year    = {2026},
+  doi     = {10.1016/j.commatsci.2025.114388},
+  url     = {https://doi.org/10.1016/j.commatsci.2025.114388}
+}
+
+@article{Nourazar2025Premelting,
+  author  = {Nourazar, Mehdi and Korzhavyi, Pavel A.},
+  title   = {Premelting in dissolution of cemented carbides},
+  journal = {Physical Review Materials},
+  volume  = {9},
+  number  = {10},
+  pages   = {103404},
+  year    = {2025},
+  doi     = {10.1103/35tp-fss7},
+  url     = {https://doi.org/10.1103/35tp-fss7}
+}
+```
+
+You may also cite this software repository:
+
+**Mehdi Nourazar** — Grain & Microstructure Size Analyzer (grain-watershed)  
+Repository: [github.com/mehDN/grain-watershed](https://github.com/mehDN/grain-watershed)
