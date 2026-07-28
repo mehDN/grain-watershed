@@ -1,6 +1,6 @@
 # Grain & Microstructure Size Analyzer for SEM Images
 
-**Adapted for WC-Co Cemented Carbides Research**  
+**Adapted for WC-Co Cemented Carbides Research**
 Based on the following papers:
 
 - Mehdi Nourazar, *Carbon trapping at the solid–liquid interface in cemented carbides*, Computational Materials Science **262**, 114388 (2026). DOI: [10.1016/j.commatsci.2025.114388](https://doi.org/10.1016/j.commatsci.2025.114388)
