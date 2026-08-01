@@ -96,3 +96,24 @@ You may also cite this software repository:
 
 **Mehdi Nourazar** — Grain & Microstructure Size Analyzer (grain-watershed)  
 Repository: [github.com/mehDN/grain-watershed](https://github.com/mehDN/grain-watershed)
+
+```bibtex
+@software{Nourazar2026grainwatershed,
+  author    = {Nourazar, Mehdi},
+  title     = {grain-watershed: Grain \& Microstructure Size Analyzer for SEM Images},
+  year      = {2026},
+  publisher = {GitHub},
+  url       = {https://github.com/mehDN/grain-watershed},
+  note      = {GitHub repository}
+}
+
+@misc{Nourazar2026grainwatershedMisc,
+  author       = {Nourazar, Mehdi},
+  title        = {grain-watershed: Grain \& Microstructure Size Analyzer for SEM Images},
+  year         = {2026},
+  howpublished = {\url{https://github.com/mehDN/grain-watershed}},
+  note         = {GitHub repository}
+}
+```
+
+Use `@software{Nourazar2026grainwatershed}` with BibLaTeX, or `@misc{Nourazar2026grainwatershedMisc}` for BibTeX engines that do not support the `software` entry type.
