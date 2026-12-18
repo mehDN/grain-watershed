@@ -108,5 +108,8 @@ Repository: [github.com/mehDN/grain-watershed](https://github.com/mehDN/grain-wa
 }
 
 ```
+## License
+MIT
+
 
 Use `@software{Nourazar2026grainwatershed}` with BibLaTeX, or `@misc{Nourazar2026grainwatershedMisc}` for BibTeX engines that do not support the `software` entry type.
